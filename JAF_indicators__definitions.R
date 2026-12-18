@@ -5465,8 +5465,12 @@ unit_of_change = "pp",
 indicator_groups = "MAIN OUTPUT OVERALL COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y15-64", sex = "T", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "T", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "T", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S1.Y15-29") = 
@@ -5477,8 +5481,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y15-29", sex = "T", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-29", sex = "T", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-29", sex = "T", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S1.Y30-54") = 
@@ -5489,8 +5497,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y30-54", sex = "T", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y30-54", sex = "T", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y30-54", sex = "T", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S1.Y55-64") = 
@@ -5501,8 +5513,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y55-64", sex = "T", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y55-64", sex = "T", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y55-64", sex = "T", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 # inside(JAF_INDICATORS, indicator_named = "PA2a.S1.Y25-54") = 
@@ -5549,8 +5565,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y15-64", sex = "F", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "F", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "F", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S2.M") = 
@@ -5561,8 +5581,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(age = "Y15-64", sex = "M", reason = "NF_PJOB", unit = "PC_SAL"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "M", reason = "NF_PJOB", unit = "PC_SAL")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "M", reason = "JOB_TCTR", unit = "PC_SAL"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S3.") = 
@@ -5585,8 +5609,12 @@ unit_of_change = "pp",
 indicator_groups = "OUTPUT SUBINDICATOR COMPENDIUM 3 COUNTRY",
 source = "Eurostat, EU Labour Force Survey",
 high_is_good = FALSE,
-value = fromEurostatDataset("lfsa_etgar", 
-    with_filters(sex = "T", reason = "NF_PJOB", unit = "PC_SAL_TEMP", age = "Y15-64"))
+value = fromFormula(a + b,
+  where = variables(
+  a = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "T", reason = "NF_PJOB", unit = "PC_SAL_TEMP")),
+  b = fromEurostatDataset("lfsa_etgar", 
+    with_filters(age = "Y15-64", sex = "T", reason = "JOB_TCTR", unit = "PC_SAL_TEMP"))))
 )
 
 inside(JAF_INDICATORS, indicator_named = "PA2a.S5.") = 
